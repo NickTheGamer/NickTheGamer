@@ -8,4 +8,4 @@ Recently graduated and looking for my first full-time software role in New Zeala
 
 ## Contact
 
-Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/nic-coetzee-40b600375/).
+Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/nicholas-coetzee/).
